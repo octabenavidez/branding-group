@@ -1,0 +1,52 @@
+.custom-swiper-prev,
+.custom-swiper-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  z-index: 20;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+  pointer-events: auto;
+}
+
+.custom-swiper-prev:hover,
+.custom-swiper-next:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.custom-swiper-prev {
+  left: 20px;
+}
+
+.custom-swiper-next {
+  right: 20px;
+}
+
+.custom-swiper-pagination {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  pointer-events: auto;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 1;
+  margin: 0 4px;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet-active {
+  background: white;
+}
